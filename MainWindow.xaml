@@ -24,6 +24,7 @@
             <Slider x:Name="sliBlue" Minimum="0" Maximum="255" ValueChanged="sliChanged"/>
             <TextBox x:Name="txtBlue" Text="0" Background="Cornsilk" LostFocus="txt_LostFocus"/>
             <Ellipse Height="150px"
+                Width="150px"
                 Margin="28px"
                 Fill="Black"
                 x:Name="ellipseSample" MouseRightButtonUp="ellipseSample_MouseRightButtonUp"/>
@@ -33,9 +34,15 @@
 
         <StackPanel Grid.Row="1" Grid.ColumnSpan="2"
             Orientation="Horizontal" HorizontalAlignment="Center">
-            <Button x:Name="btnSave" Content="Mentés CSV-be!"/>
-            <Button x:Name="btnLoad" Content="Betöltés CSV-ből!"/>
+            <Button x:Name="btnSave" Content="Mentés CSV-be!" Click="btnSave_Click"/>
+            <Button x:Name="btnLoad" Content="Betöltés CSV-ből!" Click="btnLoad_Click"/>
         </StackPanel>
+
+        <StackPanel Grid.Row="2" Grid.Column="2">
+            <Button x:Name="randomBtn" Height="30px" Width="100px" Content="Random szín" Margin="10px" Click="randomBtn_Click" Grid.Column="1" Grid.Row="2"/>
+            <TextBox x:Name="hexTxtBox" Width="100px" LostFocus="hexTxtBox_LostFocus"/>
+        </StackPanel>
+        
 
     </Grid>
 </Window>
